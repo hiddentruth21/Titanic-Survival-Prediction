@@ -1,0 +1,57 @@
+{
+    "features": [
+        "Pclass",
+        "Sex",
+        "Age",
+        "FamilySize",
+        "Fare",
+        "Embarked",
+        "Title",
+        "HasCabin"
+    ],
+    "categorical_cols": [
+        "Sex",
+        "Embarked",
+        "Title"
+    ],
+    "numerical_cols": [
+        "Pclass",
+        "Age",
+        "FamilySize",
+        "Fare",
+        "HasCabin"
+    ],
+    "encoded_feature_names": [
+        "Sex_female",
+        "Sex_male",
+        "Embarked_C",
+        "Embarked_Q",
+        "Embarked_S",
+        "Title_Master",
+        "Title_Miss",
+        "Title_Mr",
+        "Title_Mrs",
+        "Title_Officer",
+        "Title_Royalty"
+    ],
+    "age_medians": {
+        "1_Master": 4.0,
+        "1_Miss": 30.0,
+        "1_Mr": 40.0,
+        "1_Mrs": 40.0,
+        "1_Officer": 50.0,
+        "1_Royalty": 40.0,
+        "2_Master": 1.0,
+        "2_Miss": 24.0,
+        "2_Mr": 31.0,
+        "2_Mrs": 32.0,
+        "2_Officer": 46.5,
+        "3_Master": 4.0,
+        "3_Miss": 18.0,
+        "3_Mr": 26.0,
+        "3_Mrs": 31.0
+    },
+    "global_age_median": 26.0,
+    "fare_median": 14.4542,
+    "embarked_mode": "S"
+}
